@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --radius: 1rem; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+
+.text-muted-foreground { color: rgba(245,247,245,0.7); }
+.bg-muted\/40 { background-color: rgba(245,247,245,0.06); }
+.border-border\/50 { border-color: rgba(245,247,245,0.15); }
